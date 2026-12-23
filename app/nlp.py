@@ -1,4 +1,5 @@
 import requests
+
 from app.schemas import HouseFeatures
 
 OLLAMA_URL = "http://localhost:11434/api/chat"

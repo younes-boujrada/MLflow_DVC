@@ -4,7 +4,6 @@ import pandas as pd
 
 from app.nlp import extract_features
 
-
 MODEL_PATH = "models/model.joblib"
 
 model = joblib.load(MODEL_PATH)
